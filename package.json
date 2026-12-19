@@ -1,0 +1,17 @@
+{
+  "name": "stats-bento-profile",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Stats Bento - a colorful, stats-first GitHub profile README for GabrielNathanael",
+  "type": "module",
+  "scripts": {
+    "stats": "node scripts/fetch-stats.mjs",
+    "build": "node scripts/build-assets.mjs",
+    "refresh": "npm run stats && npm run build",
+    "preview": "node scripts/preview.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^2.0.2"
+  }
+}
