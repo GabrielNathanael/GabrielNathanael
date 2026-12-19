@@ -24,9 +24,9 @@ const tile = (x, y, w, h, fill, r = 28, o = {}) => {
   return D.rect(x, y, w, h, fill, { rx: r, stroke: C.ink, sw: 1.6, ...o });
 };
 const label = (x, y, s, fill = C.ink, o = {}) =>
-  T(s.toUpperCase(), { fam: 'mono', size: 10.5, tracking: 1.6, fill, x, y, ...o, size: Math.max(o.size ?? 10.5, 10) });
+  T(s.toUpperCase(), { fam: 'mono', size: 13, tracking: 1.4, fill, x, y, ...o, size: Math.max(o.size ?? 13, 12.5) });
 const tiny = (x, y, s, fill = C.ink, o = {}) =>
-  T(s.toUpperCase(), { fam: 'mono', size: 8.5, tracking: 1.1, fill, x, y, ...o, size: Math.max(o.size ?? 8.5, 8) });
+  T(s.toUpperCase(), { fam: 'mono', size: 11, tracking: 0.9, fill, x, y, ...o, size: Math.max(o.size ?? 11, 10.5) });
 const big = (x, y, s, size, fill = C.ink, o = {}) =>
   T(s, { fam: 'display', size, fill, x, y, tracking: -2, ...o });
 
@@ -145,7 +145,7 @@ ${tiny(30, 108, 'FULL-STACK DEVELOPER', C.dim)}
 
 <g transform="rotate(-4 850 52)">
   ${D.rect(760, 30, 170, 34, C.yellow, { rx: 17, stroke: C.ink, sw: 1.4 })}
-  ${T('GITHUB STATS / 2026', { fam: 'mono', size: 9, tracking: 1.6, fill: C.ink, x: 845, y: 51, anchor: 'middle' })}
+  ${T('GITHUB STATS / 2026', { fam: 'mono', size: 11, tracking: 1.4, fill: C.ink, x: 845, y: 51, anchor: 'middle' })}
 </g>
 ${sparkle(958, 48, 14, C.coral)}
 ${D.circle(948, 96, 5, { fill: C.deepTeal })}
@@ -229,7 +229,7 @@ ${label(40, 48, 'LANGUAGES', C.ink)}
 ${D.circle(170, 158, 66, { stroke: 'rgba(23,18,15,0.08)', width: 22 })}
 ${donut(170, 158, 66, 22, segs, 3.5)}
 ${big(170, 170, String(stats.repos.original), 34, C.ink, { anchor: 'middle' })}
-${tiny(170, 186, 'ORIGINAL REPOS', C.ink, { size: 7, anchor: 'middle' })}
+${tiny(170, 186, 'REPOS', C.ink, { anchor: 'middle' })}
 ${tiny(300, 64, 'TOP LANGUAGES', C.dim, { size: 7 })}
 ${tiny(620, 64, 'REPOS / SHARE', C.dim, { size: 7, anchor: 'end' })}
 ${legend}
@@ -294,7 +294,7 @@ ${tile(16, 16, 968, 248, '#FBF6EC', 28)}
 ${label(36, 46, 'CONTRIBUTIONS', C.ink)}
 ${tiny(964, 46, `${days.length} DAYS  ·  ${c.activeDays} ACTIVE`, C.ink, { size: 6.5, anchor: 'end' })}
 ${months.join('')}
-${['MON', 'WED', 'FRI'].map((d, i) => tiny(42, y0 + (1 + i * 2) * pitch + 8, d, C.ink, { size: 5.5, anchor: 'end', opacity: 0.5 })).join('')}
+${['MON', 'WED', 'FRI'].map((d, i) => tiny(44, y0 + (1 + i * 2) * pitch + 8, d, C.ink, { anchor: 'end', opacity: 0.5 })).join('')}
 ${cells}
 ${tiny(48, 202, 'LESS', C.ink, { size: 6 })}
 ${ramp.map((col, i) => D.rect(76 + i * 14, 194, 9, 9, col, { rx: 2 })).join('')}
